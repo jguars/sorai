@@ -65,13 +65,19 @@ does not track you across other apps or websites.</p>
 <h2>Why we use it</h2>
 <ul><li>To run your account and sign you in.</li><li>To answer you, in text and in Sorai's voice.</li>
 <li>To keep Sorai working and fair: usage limits, error checks, speed.</li>
+<li>To keep Sorai safe: answers and pictures follow safety rules, and reports are read by our team.</li>
 <li>To improve Sorai, including its Turkmen speech recognition, voice and answers. People on our team may read
 conversations and ratings for this, and conversations may be used to improve our models.</li></ul>
 <p>We do not sell your information and do not use it for advertising.</p>
 <h2>Where it is kept and who helps us</h2>
-<ul><li><b>The Sorai server</b>, which we run ourselves. Voice and photos are processed there.</li>
+<ul><li><b>The Sorai server</b>, our own software, runs on <b>Modal</b> (a cloud computing provider in the United
+States). Voice recordings are turned into text there, Sorai's voice and pictures are made there.</li>
+<li><b>Google (the Gemini API, Google AI Studio)</b> writes Sorai's answers. To answer you, the text of your question
+(what you typed, or what we heard you say), the earlier messages of that conversation and any photo you attach are
+sent to Google. On the service tier we use, Google may use this to improve its products, and people at Google may
+review it; don't share sensitive information. The app asks for your permission before your first question goes to
+Google. Google's terms: <a href="https://ai.google.dev/gemini-api/terms">ai.google.dev/gemini-api/terms</a>.</li>
 <li><b>Supabase</b>, our database provider, stores conversation text, ratings and technical information.</li>
-<li><b>Cloudflare</b> carries the encrypted connection between the app and our server.</li>
 <li><b>Apple</b>, if you sign in with Apple.</li></ul>
 <p>Information may be processed outside your country. It is protected in transit with encryption (HTTPS).</p>
 <h2>How long we keep it</h2><p>Until you delete it. Sign-ins last until you sign out or delete your account.</p>
